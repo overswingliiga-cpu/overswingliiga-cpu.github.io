@@ -206,7 +206,17 @@ header.hero h1 {
   background: #000;
 }
 .golf-bg canvas { display: block; width: 100%; height: 100%; }
-.golf-mini { display: none; }
+/* Työpöytä: sama piirtyvä logo yläpalkissa. Mobiilin säännöt (max-width: 760px) pysyvät ennallaan. */
+.topbar-inner .topbar-logo img { display: none; }
+.golf-mini {
+  display: block;
+  width: 128px;
+  height: 56px;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #0a0909;
+}
 @media (max-width: 760px) {
   /* staattinen ikoni pois; animaatio on palkin logo ja etusivulinkki */
   .topbar-inner .topbar-logo {

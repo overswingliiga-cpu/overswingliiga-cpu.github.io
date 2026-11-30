@@ -12,8 +12,8 @@
   document.body.insertBefore(layer, document.body.firstChild);
   var ctx = canvas.getContext("2d");
   if (!ctx) return;
-  // mobiilin pieni versio yläpalkissa (näkyy vain kapeilla näytöillä, ks. site.css .golf-mini)
-  // Sijoitetaan etusivulinkkiin, jotta staattinen ikoni voidaan piilottaa ja animaatio toimii logona.
+  // Piirtyvä logo yläpalkissa (työpöytä ja mobiili). Sijoitetaan etusivulinkkiin,
+  // jotta staattinen ikoni voidaan piilottaa ja animaatio toimii logona.
   var miniCanvas = null, bar = document.querySelector(".topbar-inner");
   if (bar) {
     miniCanvas = document.createElement("canvas");
@@ -118,7 +118,6 @@
     var apex = portrait ? H * 0.10 : H * 0.02;
     o.ctrl = [lerp(o.ball[0], o.land[0], 0.42), apex - (o.gyG - apex) * 0.55];
     o.horizon = H * (portrait ? 0.70 : 0.74);
-    o.logo = layoutLogoDesktop(o);
     return o;
   }
 
@@ -301,21 +300,6 @@
   function logoBoxAt(x, y, size) { return { x: x, y: y, s: size / 512, size: size }; }
   function lp(box, x, y) { return [box.x + x * box.s, box.y + y * box.s]; }
 
-  function layoutLogoDesktop(o) {
-    logoInit();
-    var size, x, y;
-    if (o.portrait) {
-      size = Math.min(W * 0.48, H * 0.32);
-      x = lerp(o.bx + 0.30 * o.s, o.gx, 0.30) - size * 0.42;
-      y = Math.max(8, H * 0.06);
-    } else {
-      // vaakasuunnassa logo heron tyhjään tilaan / palstojen väliin, jotta se ei peity korteista
-      size = Math.min(W * 0.25, H * 0.40);
-      x = W * 0.48 - size * 0.50;
-      y = Math.max(H * 0.10, H * 0.12);
-    }
-    return logoBoxAt(x, y, size);
-  }
   function layoutLogoMini() {
     logoInit();
     var size = Math.min(H * 0.92, W * 0.72, H - 2);
@@ -490,16 +474,6 @@
     c.restore();
     L.track = null;
     L.miniQ = null;
-  }
-  function desktopLogoProgress(p) {
-    if (reduced()) return { t: 1, fill: 0.88, ball: 1 };
-    var t = 0, fill = 0, ball = 0;
-    // herossa näkyy jo alku, jotta logo ei jää pelkästään korttien alle
-    var t0 = 0.16;
-    t = t0 + (1 - t0) * (p >= 0.48 ? 1 : smooth(p / 0.48));
-    if (p > 0.40) fill = 0.90 * (p >= 0.58 ? 1 : smooth((p - 0.40) / 0.18));
-    if (p > 0.46) ball = p >= 0.62 ? 1 : smooth((p - 0.46) / 0.16);
-    return { t: t, fill: fill, ball: ball };
   }
 
   /* ---------- dynaamiset osat ---------- */
@@ -696,7 +670,7 @@
     c.restore();
   }
 
-  /* ---------- näkymät: koko sivun tausta + mobiilin pieni versio ---------- */
+  /* ---------- näkymät: koko sivun tausta (ilman logoa) + yläpalkin logo ---------- */
   var scenes = [
     { el: layer, canvas: canvas, ctx: ctx, mini: false, W: 0, H: 0, dpr: 1, L: null, bg: null }
   ];
@@ -715,11 +689,6 @@
     c.setTransform(dpr, 0, 0, dpr, 0, 0);
     if (sc.mini) { drawMini(c, p); return; }
     drawFlag(c, p);
-    if (L.logo) {
-      var lg = desktopLogoProgress(p);
-      if (lg.fill < 0.97) drawLogoStroke(c, L.logo, lg.t, !reduced() && lg.t > 0.02 && lg.t < 0.995);
-      drawLogoComplete(c, L.logo, lg.fill, lg.ball);
-    }
     drawSwoosh(c, p);
     drawFigure(c, p);
     drawBall(c, p);
@@ -773,7 +742,7 @@
   function sizeScene(sc, force) {
     var rect = sc.el.getBoundingClientRect();
     var w = Math.round(rect.width), h = Math.round(rect.height);
-    if (!w || !h) { sc.W = sc.H = 0; return false; }   // piilossa (esim. pieni versio työpöydällä)
+    if (!w || !h) { sc.W = sc.H = 0; return false; }   // elementti ei ole näkyvissä
     var nd = Math.min(sc.mini ? 3 : 2, window.devicePixelRatio || 1);
     if (!force && w === sc.W && h === sc.H && nd === sc.dpr && sc.bg) return false;
     sc.W = W = w; sc.H = H = h; sc.dpr = dpr = nd; MINI = sc.mini;
