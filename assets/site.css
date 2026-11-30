@@ -62,18 +62,6 @@ a:focus-visible, .cta:focus-visible, .btn-out:focus-visible, .sitenav a:focus-vi
 
 .pending { color: var(--dim); font-style: italic; font-weight: 400; }
 
-/* Luonnosnauha */
-.draft {
-  background: repeating-linear-gradient(-45deg, #1a0a0c 0 14px, #210c10 14px 28px);
-  color: var(--text);
-  text-align: center;
-  font-size: .84rem;
-  font-weight: 600;
-  letter-spacing: .04em;
-  padding: .6rem 1rem;
-  border-bottom: 1px solid rgba(214, 40, 57, .45);
-}
-
 /* Yläpalkki */
 .topbar {
   position: sticky;
@@ -511,6 +499,6 @@ footer p + p { margin-top: .4rem; }
   .golf-bg, .golf-mini { display: none !important; }
   .topbar { position: static; }
   .sitenav { display: none; }
-  header.hero, .card, footer, .draft { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  header.hero, .card, footer { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .card { box-shadow: none; break-inside: avoid; }
 }
