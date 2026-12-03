@@ -206,7 +206,9 @@ header.hero h1 {
   background: #0a0909;
 }
 @media (max-width: 760px) {
-  /* staattinen ikoni pois; animaatio on palkin logo ja etusivulinkki */
+  /* staattinen ikoni pois; animaatio on palkin logo ja etusivulinkki.
+     Taustan svingirengas pois mobiilissa. */
+  header.hero::before { content: none; }
   .topbar-inner .topbar-logo {
     display: flex;
     align-items: stretch;
@@ -477,9 +479,7 @@ footer p + p { margin-top: .4rem; }
   .cta, .btn-out { display: flex; width: 100%; text-align: center; font-size: .76rem; letter-spacing: .05em; padding: .8rem 1rem; }
   header.hero h1 { font-size: clamp(1.25rem, 6.4vw, 1.7rem); letter-spacing: .02em; hyphens: manual; }
   .team { grid-template-columns: 2.4rem 1fr; }
-  header.hero { padding: 2.4rem 1.1rem 2.8rem; }
-  header.hero::before { width: 300px; height: 300px; right: -120px; top: -90px; border-width: 18px; }
-  header.hero { background: linear-gradient(180deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.50) 70%, rgba(0,0,0,.25) 100%); }
+  header.hero { padding: 2.4rem 1.1rem 2.8rem; background: linear-gradient(180deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.50) 70%, rgba(0,0,0,.25) 100%); }
   footer { background: linear-gradient(180deg, rgba(10, 10, 10, .90) 0%, rgba(10, 10, 10, .70) 100%); }
 }
 
