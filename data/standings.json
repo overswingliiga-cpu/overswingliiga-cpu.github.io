@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27T10:54:45.398256+02:00",
-  "updated_fi": "27.11.2026 klo 10.54 (Suomen aikaa)",
+  "updated": "2026-12-04T20:05:01.261491+02:00",
+  "updated_fi": "4.12.2026 klo 20.05 (Suomen aikaa)",
   "fetch_ok": true,
   "teams": [
     {
@@ -37,8 +37,32 @@
     "url": "https://simulatorgolftour.com/tournament/85603",
     "api": "https://simulatorgolftour.com/sgt-api/leaderboard/85603/net",
     "http_status": 200,
-    "played": false,
-    "rows": []
+    "played": true,
+    "rows": [
+      {
+        "position": "1",
+        "name": "Overswing Golf",
+        "rounds": [
+          "-3",
+          "–",
+          "–"
+        ],
+        "total": "-3",
+        "players": [
+          "MrL",
+          "SamuKaari"
+        ],
+        "scorecard": "https://simulatorgolftour.com/scorecard/85603/42068",
+        "raw": [
+          "1",
+          "1",
+          "MrL SamuKaari 14",
+          "SCORECARD CARD",
+          "-3 F",
+          "-3"
+        ]
+      }
+    ]
   },
   "tour": {
     "id": "4048",
