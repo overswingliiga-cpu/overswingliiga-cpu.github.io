@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T20:05:01.261491+02:00",
-  "updated_fi": "4.12.2026 klo 20.05 (Suomen aikaa)",
+  "updated": "2026-12-09T20:07:34.309879+02:00",
+  "updated_fi": "9.12.2026 klo 20.07 (Suomen aikaa)",
   "fetch_ok": true,
   "teams": [
     {
@@ -43,11 +43,11 @@
         "position": "1",
         "name": "Overswing Golf",
         "rounds": [
-          "-3",
+          "-15",
           "–",
           "–"
         ],
-        "total": "-3",
+        "total": "-15",
         "players": [
           "MrL",
           "SamuKaari"
@@ -58,8 +58,31 @@
           "1",
           "MrL SamuKaari 14",
           "SCORECARD CARD",
-          "-3 F",
-          "-3"
+          "-15 F",
+          "-15"
+        ]
+      },
+      {
+        "position": "2",
+        "name": "Hyppösen maatila",
+        "rounds": [
+          "+1",
+          "–",
+          "–"
+        ],
+        "total": "+1",
+        "players": [
+          "EDOU",
+          "OttoKaariniemi"
+        ],
+        "scorecard": "https://simulatorgolftour.com/scorecard/85603/54530",
+        "raw": [
+          "2",
+          "2",
+          "EDOU OttoKaariniemi 9",
+          "SCORECARD CARD",
+          "+1 F",
+          "+1"
         ]
       }
     ]
