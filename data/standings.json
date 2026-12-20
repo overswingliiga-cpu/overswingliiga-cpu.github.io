@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T20:07:34.309879+02:00",
-  "updated_fi": "9.12.2026 klo 20.07 (Suomen aikaa)",
+  "updated": "2026-12-20T14:53:29.948634+02:00",
+  "updated_fi": "20.12.2026 klo 14.53 (Suomen aikaa)",
   "fetch_ok": true,
   "teams": [
     {
@@ -44,7 +44,7 @@
         "name": "Overswing Golf",
         "rounds": [
           "-15",
-          "–",
+          "-13",
           "–"
         ],
         "total": "-15",
@@ -59,6 +59,7 @@
           "MrL SamuKaari 14",
           "SCORECARD CARD",
           "-15 F",
+          "-13 F",
           "-15"
         ]
       },
