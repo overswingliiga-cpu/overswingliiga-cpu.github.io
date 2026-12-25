@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T09:25:40.259516+02:00",
-  "updated_fi": "22.12.2026 klo 9.25 (Suomen aikaa)",
+  "updated": "2026-12-23T09:21:33.688169+02:00",
+  "updated_fi": "23.12.2026 klo 9.21 (Suomen aikaa)",
   "fetch_ok": true,
   "teams": [
     {
@@ -68,10 +68,10 @@
         "name": "Hyppösen maatila",
         "rounds": [
           "-7",
-          "–",
+          "-8",
           "–"
         ],
-        "total": "-7",
+        "total": "-8",
         "players": [
           "EDOU",
           "OttoKaariniemi"
@@ -83,7 +83,8 @@
           "EDOU OttoKaariniemi 9",
           "SCORECARD CARD",
           "-7 F",
-          "-7"
+          "-8 F",
+          "-8"
         ]
       }
     ]
