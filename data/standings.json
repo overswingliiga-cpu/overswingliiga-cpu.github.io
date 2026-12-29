@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T09:21:33.688169+02:00",
-  "updated_fi": "23.12.2026 klo 9.21 (Suomen aikaa)",
+  "updated": "2026-12-29T09:48:57.833182+02:00",
+  "updated_fi": "29.12.2026 klo 9.48 (Suomen aikaa)",
   "fetch_ok": true,
   "teams": [
     {
@@ -26,6 +26,19 @@
         {
           "first": "Otto",
           "sgt": "OttoKaariniemi"
+        }
+      ]
+    },
+    {
+      "name": "PSL Nykänen 1",
+      "players": [
+        {
+          "first": "Mika",
+          "sgt": "MAPA"
+        },
+        {
+          "first": "Ville",
+          "sgt": "VILLE1984"
         }
       ]
     }
@@ -65,6 +78,29 @@
       },
       {
         "position": "2",
+        "name": "PSL Nykänen 1",
+        "rounds": [
+          "-8",
+          "–",
+          "–"
+        ],
+        "total": "-8",
+        "players": [
+          "Mapa",
+          "Ville1984"
+        ],
+        "scorecard": "https://simulatorgolftour.com/scorecard/85603/42498",
+        "raw": [
+          "2",
+          "2",
+          "Mapa Ville1984 15",
+          "SCORECARD CARD",
+          "-8 F",
+          "-8"
+        ]
+      },
+      {
+        "position": "3",
         "name": "Hyppösen maatila",
         "rounds": [
           "-7",
@@ -78,8 +114,8 @@
         ],
         "scorecard": "https://simulatorgolftour.com/scorecard/85603/54530",
         "raw": [
-          "2",
-          "2",
+          "3",
+          "3",
           "EDOU OttoKaariniemi 9",
           "SCORECARD CARD",
           "-7 F",
